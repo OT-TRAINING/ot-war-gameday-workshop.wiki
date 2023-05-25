@@ -45,7 +45,7 @@ Below are the Architecture/instructions for the workshop that we are going to cr
 ## <ins>Instructions for S3 Web Hosting</ins>
 
 
-- **Step 1 :** Create an S3 bucket "ot-teamname-war-s3" and host a website with opstree.png and index.html shared on code : 
+- **Step 1 :** Create an S3 bucket "ot-teamname-war-s3" and host a website with opstree.png and index.html shared here : https://github.com/OT-TRAINING/ot-war-gameday-workshop/blob/main/Web_Files
 
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/S3.png">
 
@@ -58,7 +58,7 @@ Below are the Architecture/instructions for the workshop that we are going to cr
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/username.png">
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/database.png">
 
-- **Step 5 :** Make sure to change database configs in the application config before deploying.
+- **Step 5 :** Make sure to change database configs in application config before deploying.
 
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/config.png">
 
@@ -73,3 +73,9 @@ Below are the Architecture/instructions for the workshop that we are going to cr
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/war_pdf.png">
 
 - **Step 9 :** Your war score along with the Automation checks will be shown on your S3 website.
+
+- **Step 10 :** Now make the changes in your infra for scoring the maximum marks.
+<br>
+<br>
+## All the best :) 
+
