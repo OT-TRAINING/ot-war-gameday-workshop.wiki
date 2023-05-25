@@ -58,7 +58,7 @@ Below are the Architecture/instructions for the workshop that we are going to cr
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/username.png">
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/database.png">
 
-- **Step 5 :** Make sure to change database configs in application config before deploying.
+- **Step 5 :** Make sure to change database configs in the application config before deploying.
 
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/config.png">
 
