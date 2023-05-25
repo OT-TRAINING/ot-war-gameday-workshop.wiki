@@ -52,7 +52,7 @@ Below are the Architecture/instructions for the workshop that we are going to cr
 
 - **Step 2 :** As soon as the website is hosted and UP, inform your ot-helper for validation and further instructions.
 
-- **Step 3 :** Set up a go application on an EC2 (dependent on AWS RDS MySQL database).
+- **Step 3 :** Set up a go application on an EC2 instance which is dependent on AWS RDS (MySQL database): https://github.com/OT-TRAINING/ot-war-gameday-workshop/tree/main/attendance.
 
 - **Step 4 :** Make sure to create a master user & password, and database ( in the "additional configurations" block ) while creating RDS which will be used in the application config.
 
