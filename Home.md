@@ -46,7 +46,7 @@ Below are the Architecture/instructions for the workshop that we are going to cr
 ## <ins>Instructions for S3 Web Hosting</ins>
 
 
-- **Step 1 :** Create an S3 bucket "ot-teamname-war-s3" and host a website with opstree.png and index.html shared here: https://github.com/OT-TRAINING/ot-war-gameday-workshop/blob/main/Web_Files
+- **Step 1 :** Create an S3 bucket "ot-teamname-war-s3" (ex: ot-avengers-war-s3)and host a website with opstree.png and index.html shared here: https://github.com/OT-TRAINING/ot-war-gameday-workshop/blob/main/Web_Files
 
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/S3.png">
 
