@@ -69,7 +69,7 @@ Below are the Architecture/instructions for the workshop that we are going to cr
 
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/lens.png">
 
-- **Step 8 :** Download the pdf report generated from the WAR review, rename the file ot_teamname_war.pdf (ex: ot_avengers_war.pdf) and upload it to the S3 created.
+- **Step 8 :** Download the pdf report generated from the WAR review, rename the file ot_teamname_war.pdf (ex: ot_avengers_war.pdf) and upload it to the S3 created. Inform your ot-helper after completion for evaluation.
 
 <img src="https://raw.githubusercontent.com/OT-TRAINING/ot-war-gameday-workshop/main/images/war_pdf.png">
 
